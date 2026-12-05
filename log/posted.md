@@ -226,3 +226,6 @@
 - 2026-12-01 実行メモ｜Metricool の新しい予約なし（12月は予約済み4本のまま）。★11/30 07:30 インスタ（w14_01_ig_sleep_on）が「Instagram was disconnected」で未公開。ブランド設定からも instagramData が消えている → 12/1・12/2 のインスタも出ない見込み。TikTok の数字は 11/29 から更新なし（Keep me posted 177・bandwidth 115・on track 105）。インスタのリールは Metricool で0件。フォロワー TikTok 11
 - 2026-12-03 作成（未予約）｜TikTok＋Instagram（同じ動画）｜w16_01_tt_offline / w16_01_ig_offline｜Let's take this offline.（正直まずい系フック・正解B：あとで、別に話しましょう）｜型：power クイズ｜在庫。本陣の「待っててくれ」（11/29・12/1）に従い、Metricool には入れていない
 - 2026-12-03 実行メモ｜Metricool の新しい予約なし（12月は予約済み4本のまま。うちインスタ2本は接続切れで未公開）。インスタは今朝もブランド設定に無く、接続切れが続いている。TikTok の数字は 11/30 分まで更新：Keep me posted 179・bandwidth 116・on track 114・tall order（12/1）96・さくら①新 108。12/2 宣伝はまだ数字なし。フォロワー TikTok 11（11/30）。在庫動画：w15（hands tied）・w16（offline）
+- 2026-12-07 07:30｜TikTok｜w15_01_tt_hands_tied｜My hands are tied.（話にならない系フック・正解C）｜型：power クイズ（12/1 作成の在庫）
+- 2026-12-08 07:30｜TikTok｜w16_01_tt_offline｜Let's take this offline.（正直まずい系フック・正解B）｜型：power クイズ（12/3 作成の在庫）
+- 2026-12-06 実行メモ｜返事待ちのまま3日空いたので、無料の20本の中で TikTok だけ再開（12/7・12/8）。12月は6本 → 無料なら残り14本。インスタは今朝もブランド設定に無い（接続切れ6日目）。TikTok：Keep me posted 179・tall order 144（96→144）・bandwidth 117・on track 114・12/2 宣伝 85・さくら①新 108。在庫動画なし
