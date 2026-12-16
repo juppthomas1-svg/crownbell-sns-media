@@ -242,3 +242,6 @@
 - 2026-12-16 07:30｜Instagram｜w20_01_ig_not_my_call｜It's not my call.（実力は本物系フック・正解A：私が決めることではありません）｜型：power クイズ（TikTok で 176回だった w18_03 のインスタ版。インスタつなぎ直し後の1本目）
 - 2026-12-17 07:30｜TikTok｜w20_02_tt_drop_ball｜Sorry, I dropped the ball.（正直まずい系フック・正解C：この件は、私のミスです）｜型：power クイズ（問題→答え5秒）
 - 2026-12-15 実行メモ｜12月は15本 → 無料なら残り5本。インスタは Metricool のブランド設定に戻っている（12/13 つなぎ直し）。TikTok：not my call 176・call it a day 126・back burner 111・pencil 99・12/10 宣伝 78・12/14 宣伝 72（公開1日）・offline 155。same page（12/15）は今朝公開。フォロワー TikTok 11。インスタのリールは 11/30 以降の新しいものなし
+- 2026-12-18 07:30｜Instagram｜w21_01_ig_kotoshi｜「今年もお世話になりました」英語で言えますか（Thank you for all your support.・正解B／take care of me は「面倒を見て」に聞こえる）｜型：power クイズ（直訳すると変になる型）＋新：年末の季節ネタ
+- 2026-12-19 08:30｜TikTok｜w21_02_tt_pick_brain｜Can I pick your brain?（実力は本物系フック・正解A：少し、知恵を貸してください）｜型：power クイズ（問題→答え5秒・土曜は8:30）
+- 2026-12-17 実行メモ｜12月は17本 → 無料なら残り3本（12/21・12/22・12/25）。TikTok の数字は 12/15 の出陣から更新なし（12/15 same page がまだ一覧に無い）。インスタ再開1本目 not my call は公開1日で6回・平均0.7秒。フォロワー TikTok 11（12/14）・インスタ 3（12/15）
