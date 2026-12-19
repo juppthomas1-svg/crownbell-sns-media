@@ -245,3 +245,6 @@
 - 2026-12-18 07:30｜Instagram｜w21_01_ig_kotoshi｜「今年もお世話になりました」英語で言えますか（Thank you for all your support.・正解B／take care of me は「面倒を見て」に聞こえる）｜型：power クイズ（直訳すると変になる型）＋新：年末の季節ネタ
 - 2026-12-19 08:30｜TikTok｜w21_02_tt_pick_brain｜Can I pick your brain?（実力は本物系フック・正解A：少し、知恵を貸してください）｜型：power クイズ（問題→答え5秒・土曜は8:30）
 - 2026-12-17 実行メモ｜12月は17本 → 無料なら残り3本（12/21・12/22・12/25）。TikTok の数字は 12/15 の出陣から更新なし（12/15 same page がまだ一覧に無い）。インスタ再開1本目 not my call は公開1日で6回・平均0.7秒。フォロワー TikTok 11（12/14）・インスタ 3（12/15）
+- 2026-12-21 07:30｜Instagram｜w22_01_ig_yoiotoshi｜「良いお年を」英語で言えますか（All the best for the new year!・正解C／お年＝age のひっかけ）｜型：power クイズ（直訳すると変になる型）＋年末の季節ネタ
+- 2026-12-22 07:30｜TikTok｜w22_02_tt_ground_running｜Let's hit the ground running in January.（正直まずい系フック・正解B：最初から全力でいきましょう）｜型：power クイズ（問題→答え5秒）
+- 2026-12-20 実行メモ｜12月は19本 → 無料なら残り1本（12/25 締め切り当日・12/24 の出陣で予約）。TikTok の数字が戻った：not my call 176・drop the ball 148（公開3日）・12/14 宣伝 108（72→108）・same page 104。pick your brain（12/19）はまだ一覧に無い。インスタ：今年もお世話に 4回（平均0.5秒）・not my call 7回。フォロワー TikTok 11（12/17）・インスタ 3（12/18）。12/21 は返事がなかったので本陣の指示どおりインスタのまま
