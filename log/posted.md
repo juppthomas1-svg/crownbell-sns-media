@@ -248,3 +248,5 @@
 - 2026-12-21 07:30｜Instagram｜w22_01_ig_yoiotoshi｜「良いお年を」英語で言えますか（All the best for the new year!・正解C／お年＝age のひっかけ）｜型：power クイズ（直訳すると変になる型）＋年末の季節ネタ
 - 2026-12-22 07:30｜TikTok｜w22_02_tt_ground_running｜Let's hit the ground running in January.（正直まずい系フック・正解B：最初から全力でいきましょう）｜型：power クイズ（問題→答え5秒）
 - 2026-12-20 実行メモ｜12月は19本 → 無料なら残り1本（12/25 締め切り当日・12/24 の出陣で予約）。TikTok の数字が戻った：not my call 176・drop the ball 148（公開3日）・12/14 宣伝 108（72→108）・same page 104。pick your brain（12/19）はまだ一覧に無い。インスタ：今年もお世話に 4回（平均0.5秒）・not my call 7回。フォロワー TikTok 11（12/17）・インスタ 3（12/18）。12/21 は返事がなかったので本陣の指示どおりインスタのまま
+- 2026-12-22 作成（未予約）｜TikTok（本命）＋Instagram（予備）｜w23_01_tt_down_to_wire / w23_02_ig_down_to_wire｜We're down to the wire.（実力は本物系フック・正解A：いよいよ、ギリギリの局面です）｜型：power クイズ（問題→答え5秒）＋締め切り当日ネタ｜12/25 07:30 用。12/24 の出陣で予約する（本陣の返事がなければ TikTok）
+- 2026-12-22 実行メモ｜Metricool の新しい予約なし（12月は19本、12/23 は枠なしで休み、残り1本＝12/25）。TikTok の数字は 12/17 から更新なし（12/19 pick your brain がまだ一覧に無い・12/22 は今朝7:30公開待ち）：not my call 176・offline 156・drop the ball 148・call it a day 126・back burner 111・12/14 宣伝 108・same page 104。インスタ：良いお年を 16回（公開1日・平均2.5秒・3秒以上15.4%、つなぎ直し後の最高）・今年もお世話に 4・not my call 7。フォロワー TikTok 11（12/17）・インスタ 3（12/20）
