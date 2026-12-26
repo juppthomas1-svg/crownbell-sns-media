@@ -581,7 +581,7 @@ def quiz(v):
          f'<div id="tm" data-in="{T_Q+150 if QW>=4000 else T_Q+450}" data-out="{T_A}" data-d="250"><div class="timer"><div class="bar"><i id="bar"></i></div><div class="ring"><svg viewBox="0 0 200 200"><circle class="rbg" cx="100" cy="100" r="86"/><circle id="rfg" cx="100" cy="100" r="86"/></svg><div class="cnum" id="cn">{NC}</div></div></div>'
          f'<div class="tlab">TIME LIMIT ― 回答まで</div></div>'
          + (f'<div class="qslot"><div class="qfoot a" data-in="{T_Q+600}" data-out="{T_A}" data-d="250">'
-            f'<div class="qf-l">ビジネス英語実務検定〈初級〉</div><div class="qf-m">受験料 <em>12月25日まで無料</em></div>'
+            f'<div class="qf-l">ビジネス英語実務検定〈初級〉</div><div class="qf-m">{v.get("qfoot_m", "受験料 <em>12月25日まで無料</em>")}</div>'
             f'<div class="qf-s">国際ビジネス言語認定協会が認定する民間資格です</div></div>'
             f'<div class="ex a" data-in="{T_A+350}">{v["ex"]}</div></div></div></div>' if v.get("qfoot", True) else
             f'<div class="ex a" data-in="{T_A+350}">{v["ex"]}</div></div></div>'))

@@ -1,0 +1,251 @@
+[
+ {
+  "kind": "quiz",
+  "audio": "quiz_epic",
+  "figure": true,
+  "theme": "power",
+  "kicker": "世界のビジネスで活躍したいあなたへ",
+  "kicker_html": "<span class=\"rd\">世界のビジネス</span>で<br>活躍したいあなたへ",
+  "end_lead": "履歴書を、より強く。<br>強みを、より多く。",
+  "band": [
+   "スマホで24時間受験",
+   "20問・20分"
+  ],
+  "qfoot_m": "スマホで <em>24時間受験</em>",
+  "tags": "#ビジ検 #ビジネス英語 #英語クイズ #今年こそ英語 #英語学習",
+  "qwait": 5000,
+  "dur": 11500,
+  "id": "w24_01_tt_akeome",
+  "platform": "tt",
+  "date": "2027-01-01T07:30:00",
+  "hook": "<span style=\"font-size:.86em\">「あけまして<br>おめでとう」<br>英語で<em>言えますか？</em></span>",
+  "q": "<span class=\"en\">取引先への、新年の挨拶。</span>自然なのは？",
+  "opts": [
+   "Congrats, new year!",
+   "Happy New Year!",
+   "Open the new year!"
+  ],
+  "ans": 1,
+  "ex": "<b>Happy New Year!</b> ＝<br>「明けまして」は訳さなくてよい。",
+  "camp": {
+   "h3": "今年の目標に、<br><em>ビジネス英語。</em>",
+   "chips": [
+    "初級 1,000円",
+    "20問",
+    "20分",
+    "合格証つき"
+   ],
+   "fine": "合格すると、認定番号つきの合格証を発行します<br>スマホで24時間いつでも受験できます<br>※国際ビジネス言語認定協会が認定する民間資格です",
+   "how": "<div class=\"card\"><img src=\"qr.png\"><div class=\"t\">受験は<br><b>「ビジネス英語実務検定」</b><br>で検索<br><span class=\"s\">またはQRをスクショ → 長押し</span><br><span class=\"url\">crownbell-kentei.netlify.app/tiktok</span></div></div>"
+  },
+  "caption": "世界のビジネスで活躍したいあなたへ。\n「あけましておめでとうございます」、英語で言えますか。直訳すると、少し不自然になります。答えは動画の後半で。\n今年こそ英語、の一歩目に。ビジネス英語実務検定〈初級〉は20問・20分、スマホで24時間いつでも受験できます。\n受験は「ビジネス英語実務検定」で検索するか、最後の画面のQRをスクショしてください。\n国際ビジネス言語認定協会が認定する民間資格です",
+  "caption_tail": "https://crownbell-kentei.netlify.app/tiktok",
+  "_title": "新年の挨拶を英語で"
+ },
+ {
+  "kind": "quiz",
+  "audio": "quiz_epic",
+  "figure": true,
+  "theme": "power",
+  "kicker": "世界のビジネスで活躍したいあなたへ",
+  "kicker_html": "<span class=\"rd\">世界のビジネス</span>で<br>活躍したいあなたへ",
+  "end_lead": "履歴書を、より強く。<br>強みを、より多く。",
+  "band": [
+   "スマホで24時間受験",
+   "20問・20分"
+  ],
+  "qfoot_m": "スマホで <em>24時間受験</em>",
+  "tags": "#ビジ検 #ビジネス英語 #英語クイズ #今年こそ英語 #英語学習",
+  "qwait": 5000,
+  "dur": 11500,
+  "id": "w24_01_ig_akeome",
+  "platform": "ig",
+  "date": "2027-01-01T07:30:00",
+  "hook": "<span style=\"font-size:.86em\">「あけまして<br>おめでとう」<br>英語で<em>言えますか？</em></span>",
+  "q": "<span class=\"en\">取引先への、新年の挨拶。</span>自然なのは？",
+  "opts": [
+   "Congrats, new year!",
+   "Happy New Year!",
+   "Open the new year!"
+  ],
+  "ans": 1,
+  "ex": "<b>Happy New Year!</b> ＝<br>「明けまして」は訳さなくてよい。",
+  "camp": {
+   "h3": "今年の目標に、<br><em>ビジネス英語。</em>",
+   "chips": [
+    "初級 1,000円",
+    "20問",
+    "20分",
+    "合格証つき"
+   ],
+   "fine": "合格すると、認定番号つきの合格証を発行します<br>スマホで24時間いつでも受験できます<br>※国際ビジネス言語認定協会が認定する民間資格です"
+  },
+  "caption": "世界のビジネスで活躍したいあなたへ。\n「あけましておめでとうございます」、英語で言えますか。直訳すると、少し不自然になります。答えは動画の後半で。\n今年こそ英語、の一歩目に。ビジネス英語実務検定〈初級〉は20問・20分、スマホで24時間いつでも受験できます。\n受験はプロフィールのリンクから。\n国際ビジネス言語認定協会が認定する民間資格です"
+ },
+ {
+  "kind": "quiz",
+  "audio": "quiz_epic",
+  "figure": true,
+  "theme": "power",
+  "kicker": "世界のビジネスで活躍したいあなたへ",
+  "kicker_html": "<span class=\"rd\">世界のビジネス</span>で<br>活躍したいあなたへ",
+  "end_lead": "履歴書を、より強く。<br>強みを、より多く。",
+  "band": [
+   "スマホで24時間受験",
+   "20問・20分"
+  ],
+  "qfoot_m": "スマホで <em>24時間受験</em>",
+  "tags": "#ビジ検 #ビジネス英語 #英語クイズ #今年こそ英語 #英語学習",
+  "qwait": 5000,
+  "dur": 11500,
+  "id": "w24_02_tt_right_foot",
+  "platform": "tt",
+  "date": "2027-01-02T08:30:00",
+  "hook": "この英語が<br>分からないなら、<br><em>正直まずいです。</em>",
+  "q": "<span class=\"en\">“Let's start the year off on the right foot.”</span>意味として正しいのは？",
+  "opts": [
+   "右足から、歩き始めましょう。",
+   "今年は、歩いて通勤しましょう。",
+   "幸先よく、一年を始めましょう。"
+  ],
+  "ans": 2,
+  "ex": "<b>on the right foot</b> ＝<br>幸先よく、よいスタートで。",
+  "camp": {
+   "h3": "今年の目標に、<br><em>ビジネス英語。</em>",
+   "chips": [
+    "初級 1,000円",
+    "20問",
+    "20分",
+    "合格証つき"
+   ],
+   "fine": "合格すると、認定番号つきの合格証を発行します<br>スマホで24時間いつでも受験できます<br>※国際ビジネス言語認定協会が認定する民間資格です",
+   "how": "<div class=\"card\"><img src=\"qr.png\"><div class=\"t\">受験は<br><b>「ビジネス英語実務検定」</b><br>で検索<br><span class=\"s\">またはQRをスクショ → 長押し</span><br><span class=\"url\">crownbell-kentei.netlify.app/tiktok</span></div></div>"
+  },
+  "caption": "世界のビジネスで活躍したいあなたへ。\nこの英語が分からないなら、正直まずいです。「Let's start the year off on the right foot.」の意味、分かりますか。答えは動画の後半で。\n今年こそ英語、の一歩目に。ビジネス英語実務検定〈初級〉は20問・20分、スマホで24時間いつでも受験できます。\n受験は「ビジネス英語実務検定」で検索するか、最後の画面のQRをスクショしてください。\n国際ビジネス言語認定協会が認定する民間資格です",
+  "caption_tail": "https://crownbell-kentei.netlify.app/tiktok",
+  "_title": "正直まずいです"
+ },
+ {
+  "kind": "quiz",
+  "audio": "quiz_epic",
+  "figure": true,
+  "theme": "power",
+  "kicker": "世界のビジネスで活躍したいあなたへ",
+  "kicker_html": "<span class=\"rd\">世界のビジネス</span>で<br>活躍したいあなたへ",
+  "end_lead": "履歴書を、より強く。<br>強みを、より多く。",
+  "band": [
+   "スマホで24時間受験",
+   "20問・20分"
+  ],
+  "qfoot_m": "スマホで <em>24時間受験</em>",
+  "tags": "#ビジ検 #ビジネス英語 #英語クイズ #今年こそ英語 #英語学習",
+  "qwait": 5000,
+  "dur": 11500,
+  "id": "w24_02_ig_right_foot",
+  "platform": "ig",
+  "date": "2027-01-02T08:30:00",
+  "hook": "この英語が<br>分からないなら、<br><em>正直まずいです。</em>",
+  "q": "<span class=\"en\">“Let's start the year off on the right foot.”</span>意味として正しいのは？",
+  "opts": [
+   "右足から、歩き始めましょう。",
+   "今年は、歩いて通勤しましょう。",
+   "幸先よく、一年を始めましょう。"
+  ],
+  "ans": 2,
+  "ex": "<b>on the right foot</b> ＝<br>幸先よく、よいスタートで。",
+  "camp": {
+   "h3": "今年の目標に、<br><em>ビジネス英語。</em>",
+   "chips": [
+    "初級 1,000円",
+    "20問",
+    "20分",
+    "合格証つき"
+   ],
+   "fine": "合格すると、認定番号つきの合格証を発行します<br>スマホで24時間いつでも受験できます<br>※国際ビジネス言語認定協会が認定する民間資格です"
+  },
+  "caption": "世界のビジネスで活躍したいあなたへ。\nこの英語が分からないなら、正直まずいです。「Let's start the year off on the right foot.」の意味、分かりますか。答えは動画の後半で。\n今年こそ英語、の一歩目に。ビジネス英語実務検定〈初級〉は20問・20分、スマホで24時間いつでも受験できます。\n受験はプロフィールのリンクから。\n国際ビジネス言語認定協会が認定する民間資格です"
+ },
+ {
+  "kind": "quiz",
+  "audio": "quiz_epic",
+  "figure": true,
+  "theme": "power",
+  "kicker": "世界のビジネスで活躍したいあなたへ",
+  "kicker_html": "<span class=\"rd\">世界のビジネス</span>で<br>活躍したいあなたへ",
+  "end_lead": "履歴書を、より強く。<br>強みを、より多く。",
+  "band": [
+   "スマホで24時間受験",
+   "20問・20分"
+  ],
+  "qfoot_m": "スマホで <em>24時間受験</em>",
+  "tags": "#ビジ検 #ビジネス英語 #英語クイズ #今年こそ英語 #英語学習",
+  "qwait": 5000,
+  "dur": 11500,
+  "id": "w24_03_tt_resolution",
+  "platform": "tt",
+  "date": "2027-01-03T08:30:00",
+  "hook": "<span style=\"font-size:.86em\">「今年の抱負は？」<br>英語で<em>言えますか？</em></span>",
+  "q": "<span class=\"en\">新年の雑談で、同僚に。</span>自然なのは？",
+  "opts": [
+   "Any New Year's resolutions?",
+   "Your dream of this year?",
+   "What's your target 2027?"
+  ],
+  "ans": 0,
+  "ex": "<b>resolution</b> ＝<br>新年の抱負・決意。",
+  "camp": {
+   "h3": "今年の目標に、<br><em>ビジネス英語。</em>",
+   "chips": [
+    "初級 1,000円",
+    "20問",
+    "20分",
+    "合格証つき"
+   ],
+   "fine": "合格すると、認定番号つきの合格証を発行します<br>スマホで24時間いつでも受験できます<br>※国際ビジネス言語認定協会が認定する民間資格です",
+   "how": "<div class=\"card\"><img src=\"qr.png\"><div class=\"t\">受験は<br><b>「ビジネス英語実務検定」</b><br>で検索<br><span class=\"s\">またはQRをスクショ → 長押し</span><br><span class=\"url\">crownbell-kentei.netlify.app/tiktok</span></div></div>"
+  },
+  "caption": "世界のビジネスで活躍したいあなたへ。\n「今年の抱負は？」、英語で言えますか。新年の雑談で、そのまま使える一言です。答えは動画の後半で。\n今年の目標に、ビジネス英語を。ビジネス英語実務検定〈初級〉は20問・20分、スマホで24時間いつでも受験できます。\n受験は「ビジネス英語実務検定」で検索するか、最後の画面のQRをスクショしてください。\n国際ビジネス言語認定協会が認定する民間資格です",
+  "caption_tail": "https://crownbell-kentei.netlify.app/tiktok",
+  "_title": "今年の抱負を英語で"
+ },
+ {
+  "kind": "quiz",
+  "audio": "quiz_epic",
+  "figure": true,
+  "theme": "power",
+  "kicker": "世界のビジネスで活躍したいあなたへ",
+  "kicker_html": "<span class=\"rd\">世界のビジネス</span>で<br>活躍したいあなたへ",
+  "end_lead": "履歴書を、より強く。<br>強みを、より多く。",
+  "band": [
+   "スマホで24時間受験",
+   "20問・20分"
+  ],
+  "qfoot_m": "スマホで <em>24時間受験</em>",
+  "tags": "#ビジ検 #ビジネス英語 #英語クイズ #今年こそ英語 #英語学習",
+  "qwait": 5000,
+  "dur": 11500,
+  "id": "w24_03_ig_resolution",
+  "platform": "ig",
+  "date": "2027-01-03T08:30:00",
+  "hook": "<span style=\"font-size:.86em\">「今年の抱負は？」<br>英語で<em>言えますか？</em></span>",
+  "q": "<span class=\"en\">新年の雑談で、同僚に。</span>自然なのは？",
+  "opts": [
+   "Any New Year's resolutions?",
+   "Your dream of this year?",
+   "What's your target 2027?"
+  ],
+  "ans": 0,
+  "ex": "<b>resolution</b> ＝<br>新年の抱負・決意。",
+  "camp": {
+   "h3": "今年の目標に、<br><em>ビジネス英語。</em>",
+   "chips": [
+    "初級 1,000円",
+    "20問",
+    "20分",
+    "合格証つき"
+   ],
+   "fine": "合格すると、認定番号つきの合格証を発行します<br>スマホで24時間いつでも受験できます<br>※国際ビジネス言語認定協会が認定する民間資格です"
+  },
+  "caption": "世界のビジネスで活躍したいあなたへ。\n「今年の抱負は？」、英語で言えますか。新年の雑談で、そのまま使える一言です。答えは動画の後半で。\n今年の目標に、ビジネス英語を。ビジネス英語実務検定〈初級〉は20問・20分、スマホで24時間いつでも受験できます。\n受験はプロフィールのリンクから。\n国際ビジネス言語認定協会が認定する民間資格です"
+ }
+]
