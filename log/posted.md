@@ -256,3 +256,6 @@
 - 2026-12-27 作成（未予約）｜TikTok＋Instagram（同じ問題）｜w24_02_tt_right_foot / w24_02_ig_right_foot｜Let's start the year off on the right foot.（正直まずい系フック・正解C：幸先よく、一年を始めましょう）｜型：power クイズ＋新年ネタ｜1/2 08:30 用
 - 2026-12-27 作成（未予約）｜TikTok＋Instagram（同じ問題）｜w24_03_tt_resolution / w24_03_ig_resolution｜「今年の抱負は？」英語で言えますか（正解A：Any New Year's resolutions?）｜型：power クイズ（直訳すると変になる型）＋新年ネタ｜1/3 08:30 用
 - 2026-12-27 実行メモ｜12月は20本で使い切り、12/26〜12/31 は予約なし（Metricool の予約一覧も1月まで空）。TikTok の数字が戻った：12/25 down to the wire 171（自動で今月2番目）・12/22 ground running 142（9→142）・12/17 drop the ball 148・12/19 pick your brain 95・12/13 not my call 176。インスタ：良いお年を 20（平均2.2秒・3秒以上11.8%）。フォロワー インスタ 3
+- 2026-12-29 作成（未予約）｜TikTok｜w25_01_tt_up_to_speed｜Let me bring you up to speed.（実力は本物系フック・正解B：いまの状況を、共有しますね）｜型：power クイズ＋仕事始めネタ｜1/4（月）07:30 用。1/3 の出陣で予約する
+- 2026-12-29 作成（未予約）｜TikTok｜w25_02_tt_ring_bell｜Does that ring a bell?（話にならない系フック・正解A：聞き覚え、ありますか？）｜型：power クイズ｜1/6（水）07:30 用（1日おき案）
+- 2026-12-29 実行メモ｜予約なし（12月は20本で使い切り、Metricool の予約一覧は 12/29〜1/31 で0件）。数字は 12/27 から変化なし（TikTok の取り込みが 12/25 分で止まっている様子）：down to the wire 171・ground running 142・drop the ball 148・pick your brain 95・not my call 176。インスタ：良いお年を 20。フォロワー TikTok 11（12/25）・インスタ 3

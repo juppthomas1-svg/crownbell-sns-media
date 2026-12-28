@@ -1,0 +1,88 @@
+[
+ {
+  "kind": "quiz",
+  "audio": "quiz_epic",
+  "figure": true,
+  "theme": "power",
+  "kicker": "世界のビジネスで活躍したいあなたへ",
+  "kicker_html": "<span class=\"rd\">世界のビジネス</span>で<br>活躍したいあなたへ",
+  "end_lead": "履歴書を、より強く。<br>強みを、より多く。",
+  "band": [
+   "スマホで24時間受験",
+   "20問・20分"
+  ],
+  "qfoot_m": "スマホで <em>24時間受験</em>",
+  "tags": "#ビジ検 #ビジネス英語 #英語クイズ #今年こそ英語 #英語学習",
+  "qwait": 5000,
+  "dur": 11500,
+  "id": "w25_01_tt_up_to_speed",
+  "platform": "tt",
+  "date": "2027-01-04T07:30:00",
+  "hook": "即答できたら、<br>ビジネス英語の<br><em>実力は本物です。</em>",
+  "q": "<span class=\"en\">“Let me bring you<br>up to speed.”</span>意味として正しいのは？",
+  "opts": [
+   "もっと、急いで進めましょう。",
+   "いまの状況を、共有しますね。",
+   "車で、迎えに行きますね。"
+  ],
+  "ans": 1,
+  "ex": "<b>bring ～ up to speed</b> ＝<br>最新の状況を、伝える。",
+  "camp": {
+   "h3": "今年の目標に、<br><em>ビジネス英語。</em>",
+   "chips": [
+    "初級 1,000円",
+    "20問",
+    "20分",
+    "合格証つき"
+   ],
+   "fine": "合格すると、認定番号つきの合格証を発行します<br>スマホで24時間いつでも受験できます<br>※国際ビジネス言語認定協会が認定する民間資格です",
+   "how": "<div class=\"card\"><img src=\"qr.png\"><div class=\"t\">受験は<br><b>「ビジネス英語実務検定」</b><br>で検索<br><span class=\"s\">またはQRをスクショ → 長押し</span><br><span class=\"url\">crownbell-kentei.netlify.app/tiktok</span></div></div>"
+  },
+  "caption": "世界のビジネスで活躍したいあなたへ。\n即答できたら、ビジネス英語の実力は本物です。「Let me bring you up to speed.」の意味、分かりますか。仕事始めの職場で、よく聞く一言です。答えは動画の後半で。\n今年こそ英語、の一歩目に。ビジネス英語実務検定〈初級〉は20問・20分、スマホで24時間いつでも受験できます。\n受験は「ビジネス英語実務検定」で検索するか、最後の画面のQRをスクショしてください。\n国際ビジネス言語認定協会が認定する民間資格です",
+  "caption_tail": "https://crownbell-kentei.netlify.app/tiktok",
+  "_title": "仕事始めの一言"
+ },
+ {
+  "kind": "quiz",
+  "audio": "quiz_epic",
+  "figure": true,
+  "theme": "power",
+  "kicker": "世界のビジネスで活躍したいあなたへ",
+  "kicker_html": "<span class=\"rd\">世界のビジネス</span>で<br>活躍したいあなたへ",
+  "end_lead": "履歴書を、より強く。<br>強みを、より多く。",
+  "band": [
+   "スマホで24時間受験",
+   "20問・20分"
+  ],
+  "qfoot_m": "スマホで <em>24時間受験</em>",
+  "tags": "#ビジ検 #ビジネス英語 #英語クイズ #今年こそ英語 #英語学習",
+  "qwait": 5000,
+  "dur": 11500,
+  "id": "w25_02_tt_ring_bell",
+  "platform": "tt",
+  "date": "2027-01-06T07:30:00",
+  "hook": "この英語、<br>分からないと<br><em>話になりません。</em>",
+  "q": "<span class=\"en\">“Does that ring a bell?”</span>意味として正しいのは？",
+  "opts": [
+   "聞き覚え、ありますか？",
+   "ベルを、鳴らしましょうか？",
+   "電話を、もらえますか？"
+  ],
+  "ans": 0,
+  "ex": "<b>ring a bell</b> ＝<br>聞き覚えがある、思い当たる。",
+  "camp": {
+   "h3": "今年の目標に、<br><em>ビジネス英語。</em>",
+   "chips": [
+    "初級 1,000円",
+    "20問",
+    "20分",
+    "合格証つき"
+   ],
+   "fine": "合格すると、認定番号つきの合格証を発行します<br>スマホで24時間いつでも受験できます<br>※国際ビジネス言語認定協会が認定する民間資格です",
+   "how": "<div class=\"card\"><img src=\"qr.png\"><div class=\"t\">受験は<br><b>「ビジネス英語実務検定」</b><br>で検索<br><span class=\"s\">またはQRをスクショ → 長押し</span><br><span class=\"url\">crownbell-kentei.netlify.app/tiktok</span></div></div>"
+  },
+  "caption": "世界のビジネスで活躍したいあなたへ。\nこの英語、分からないと話になりません。「Does that ring a bell?」の意味、即答できますか。答えは動画の後半で。\n今年こそ英語、の一歩目に。ビジネス英語実務検定〈初級〉は20問・20分、スマホで24時間いつでも受験できます。\n受験は「ビジネス英語実務検定」で検索するか、最後の画面のQRをスクショしてください。\n国際ビジネス言語認定協会が認定する民間資格です",
+  "caption_tail": "https://crownbell-kentei.netlify.app/tiktok",
+  "_title": "話にならない"
+ }
+]
