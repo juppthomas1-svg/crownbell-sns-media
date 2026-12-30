@@ -259,3 +259,10 @@
 - 2026-12-29 作成（未予約）｜TikTok｜w25_01_tt_up_to_speed｜Let me bring you up to speed.（実力は本物系フック・正解B：いまの状況を、共有しますね）｜型：power クイズ＋仕事始めネタ｜1/4（月）07:30 用。1/3 の出陣で予約する
 - 2026-12-29 作成（未予約）｜TikTok｜w25_02_tt_ring_bell｜Does that ring a bell?（話にならない系フック・正解A：聞き覚え、ありますか？）｜型：power クイズ｜1/6（水）07:30 用（1日おき案）
 - 2026-12-29 実行メモ｜予約なし（12月は20本で使い切り、Metricool の予約一覧は 12/29〜1/31 で0件）。数字は 12/27 から変化なし（TikTok の取り込みが 12/25 分で止まっている様子）：down to the wire 171・ground running 142・drop the ball 148・pick your brain 95・not my call 176。インスタ：良いお年を 20。フォロワー TikTok 11（12/25）・インスタ 3
+- 2027-01-01 07:30｜TikTok｜w24_01_tt_akeome｜「あけましておめでとう」英語で言えますか（正解B：Happy New Year!）｜型：power クイズ（直訳すると変になる型）＋新年ネタ｜1月1本目
+- 2027-01-01 07:30｜Instagram｜w24_01_ig_akeome｜上と同じ問題（最後の画面はプロフィールのリンク）｜型：power クイズ＋新年ネタ｜1月2本目
+- 2027-01-02 08:30｜TikTok｜w24_02_tt_right_foot｜Let's start the year off on the right foot.（正直まずい系フック・正解C）｜型：power クイズ＋新年ネタ｜1月3本目
+- 2027-01-02 08:30｜Instagram｜w24_02_ig_right_foot｜上と同じ問題｜型：power クイズ＋新年ネタ｜1月4本目
+- 2027-01-03 08:30｜TikTok｜w24_03_tt_resolution｜「今年の抱負は？」英語で言えますか（正解A：Any New Year's resolutions?）｜型：power クイズ（直訳すると変になる型）＋新年ネタ｜1月5本目
+- 2027-01-03 08:30｜Instagram｜w24_03_ig_resolution｜上と同じ問題｜型：power クイズ＋新年ネタ｜1月6本目
+- 2026-12-31 実行メモ｜1/1〜1/3 の6本を予約（Metricool の返り値で時刻ずれなし）。1月は6本 → 残り14本。TikTok の投稿文の「『ビジネス英語実務検定』で検索」を「下のURLか、最後の画面のQR」に変えた（12/30 本陣の注意：検索すると別の検定が上に出る）。動画の最後の画面は変えていない。数字は 12/27 から変化なし（TikTok の取り込みが 12/25 分で止まったまま）：down to the wire 171・ground running 142・drop the ball 148・pick your brain 95・not my call 176。インスタ：良いお年を 20（平均2.2秒・3秒以上11.8%）
